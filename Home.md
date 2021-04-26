@@ -7,10 +7,22 @@ The objective of NinjasTower is to jump from platform to platform to see how hig
 * Start game button
 * Players can move left, right, and jump
 * Players can jump from platform to platform
+* Objects will fly across the screen in many directions
 
 ## Architecture and Technologies
 NinjasTower will be built with JavaScript, HTML, CSS, and Canvas. It will also be implemented with character sprites that will depict the character's movements. 
 
 ## Implementation Timeline
-**Day 1:** Set up all the necessary files and implement the character functionality. <br/>
-**Day 2:** 
+**Day 1:** 
+* Set up all the necessary files and implement the character functionality.
+* Add in character sprites
+
+**Day 2-3:**
+* Implement platforms where the player can move and jump onto them
+* Implement the score system
+* Implement About modal with game background and instructions
+* Add in platform sprites
+
+**Day 4:** 
+* Implement objects that fly across the screen. If the player gets hit by the object, they lose
+* Add in object sprites
