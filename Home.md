@@ -1,0 +1,16 @@
+# Welcome to the NinjasTower wiki!
+
+## Background
+The objective of NinjasTower is to jump from platform to platform to see how high you can go. There will be flying objects that the player has to dodge. If the player gets hit or falls off the platform, the player loses. There is also no idle time. The screen will gradually scroll up. If the player touches the bottom screen, the player loses as well.
+
+## Functionality and MVP:
+* Start game button
+* Players can move left, right, and jump
+* Players can jump from platform to platform
+
+## Architecture and Technologies
+NinjasTower will be built with JavaScript, HTML, CSS, and Canvas. It will also be implemented with character sprites that will depict the character's movements. 
+
+## Implementation Timeline
+**Day 1:** Set up all the necessary files and implement the character functionality. <br/>
+**Day 2:** 
