@@ -11,7 +11,9 @@ The objective of NinjasTower is to jump from platform to platform to see how hig
 
 ## Wireframe
 This app will be a single screen, which will be in the center of the browser. It will have an about button and a music button in the top-right corner. Clicking the about button will open a modal that will have information about the game and instructions how to play the game. The title will be in the center of the screen. The github and Linkedin icons will be at the top-left which will lead to its respective pages.
-
+<br/>
+![](https://github.com/SouVangLee/NinjasTower/blob/main/images/ninjastower_wireframe.jpg)
+<br/>
 ## Architecture and Technologies
 NinjasTower will be built with JavaScript, HTML, CSS, and Canvas. It will also be implemented with character sprites that will depict the character's movements. 
 
