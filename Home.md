@@ -1,7 +1,7 @@
 # Welcome to the NinjasTower wiki!
 
 ## Background
-The objective of NinjasTower is to jump from platform to platform to see how high you can go. There will be flying objects that the player has to dodge. If the player gets hit or falls off the platform, the player loses. There is also no idle time. The screen will gradually scroll up. If the player touches the bottom screen, the player loses as well.
+The objective of NinjasTower is to jump from platform to platform to see how high you can go. There will be flying objects that the player has to dodge. If the player gets hit or falls off the platform, the player loses. Platforms will fall at a constant speed.
 
 ## Functionality and MVP:
 * Players can move left, right, and jump
